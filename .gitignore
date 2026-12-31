@@ -1,0 +1,5 @@
+.qodo/
+__pycache__/
+*.pyc
+.vercel/
+our_*_wishes.txt
